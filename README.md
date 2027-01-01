@@ -12,7 +12,7 @@ AidNet is a Kotlin and Jetpack Compose Android application for emergency prepare
 
 [View APK releases](https://github.com/syedaarishmehdii-ui/RescueLink/releases)
 
-The team has built and tested the V4.0 Lite APK locally. The APK is **not yet uploaded to GitHub Releases**. When a release includes `AidNet-V40-Lite.apk`, download it from that release. Use the normal Android installer and keep Play Protect enabled.
+The project team has supplied `AidNet-V1.0.apk` (42 MB) for publication. Check GitHub Releases for the installer. Use the normal Android installer and keep Play Protect enabled.
 
 ## Project team – B.Tech CSE
 
@@ -30,6 +30,6 @@ Kotlin, Jetpack Compose, Android Studio, Gradle, Android GPS and Bluetooth LE, O
 
 ## Repository history
 
-Previous Android source upgrade files remain in [upgrades/](upgrades/). The current one-page project website is in [docs/](docs/).
+Previous Android source upgrade files remain in [upgrades/](upgrades/). The one-page project website is published from [index.html](index.html), with a mirror in [docs/](docs/).
 
 AidNet is an academic safety-assistance prototype. It does not guarantee message delivery, emergency dispatch, GPS accuracy, or medical diagnosis.
