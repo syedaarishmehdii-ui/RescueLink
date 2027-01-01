@@ -1,162 +1,25 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#080808">
-<meta name="description" content="RescueLink personal safety and health web app.">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./icon-192.png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-<title>RescueLink</title>
-<link rel="stylesheet" href="./styles.css">
-<script defer src="./app.js"></script>
-<script defer src="./map.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0c0c"><meta name="description" content="AidNet Project — Android app for personal safety and emergency assistance.">
+<title>AidNet Project</title><link rel="icon" href="assets/logo.webp">
+<style>
+:root{--ink:#151515;--muted:#555555;--red:#df152b;--deep:#b51524;--light:#f5f5f5;--line:#dedede;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--white);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}a{color:inherit}img{display:block;max-width:100%}button,a{touch-action:manipulation}.shell{max-width:1180px;margin:auto;padding:0 32px}.top{background:#0c0c0c;color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #303030}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.5px}.brand img{width:38px;height:38px;border-radius:10px}.links{display:flex;gap:26px;align-items:center}.links a{text-decoration:none;color:#dedede;font-size:15px;font-weight:600}.links a:hover,.links a:focus-visible{color:white}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;padding:13px 20px;text-decoration:none;background:var(--red);color:white;font-weight:700;font-size:15px;cursor:pointer}.button:hover{background:#ba101e}.button:focus-visible,a:focus-visible{outline:3px solid #ff454d;outline-offset:4px}.hero{color:#fff;background:radial-gradient(ellipse at 90% 25%,#8a0915 0%,#2b0c10 33%,#0c0c0c 72%);border-bottom:5px solid var(--red);padding:76px 0 88px}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:13px;color:#ff434b}.hero h1{font-size:clamp(54px,8vw,101px);line-height:1.02;margin:10px 0 23px;letter-spacing:-.07em}.hero h2{font-size:clamp(21px,2.7vw,32px);line-height:1.3;margin:0 0 21px;font-weight:600;max-width:660px}.hero p{font-size:18px;color:#dedede;max-width:600px;margin-bottom:30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.secondary{background:transparent;border:1px solid #eeeeee}.secondary:hover{background:#222222}.hero-mark{display:flex;justify-content:center;align-items:center;padding:25px}.hero-mark img{max-width:395px;filter:drop-shadow(0 20px 38px #0009)}.intro{padding:66px 0}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.section-label{text-transform:uppercase;font-size:13px;letter-spacing:1.8px;color:var(--red);font-weight:800;margin:0 0 8px}h2{margin:0 0 20px;line-height:1.14;font-size:clamp(30px,4vw,46px);letter-spacing:-.045em}h3{margin:0 0 7px;line-height:1.3;font-size:20px}p{margin:0 0 15px}.lead{font-size:19px;color:var(--muted)}.feature{border-top:1px solid var(--line);padding:17px 0;display:grid;grid-template-columns:170px 1fr;gap:17px}.feature:last-child{border-bottom:1px solid var(--line)}.feature strong{color:var(--ink);font-size:17px}.feature span{color:var(--muted)}.screens{padding:64px 0;background:#f2f2f2}.screen-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:30px}.screen-head p{max-width:460px;color:var(--muted);margin-bottom:6px}.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.phone{min-width:0;margin:0}.phone img{height:410px;width:100%;object-fit:contain;background:#111111;border-radius:18px;padding:8px}.phone figcaption{text-align:center;font-weight:700;margin:12px 0 0}.tech{padding:68px 0}.tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}.tech-item{padding:24px 0;border-top:2px solid #e5e5e5}.tech-item:nth-child(-n+3){border-color:var(--red)}.tech-item p{color:var(--muted)}.team{background:#0c0c0c;color:white;padding:67px 0}.team .section-label{color:#ff434b}.team .lead{color:#dddddd}.people{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}.person{padding:24px;border:1px solid #424242;border-radius:12px;background:#1c1c1c}.person .avatar{width:47px;height:47px;display:grid;place-items:center;background:#df152b;border-radius:50%;font-size:19px;font-weight:800;margin-bottom:20px}.person h3{font-size:21px}.person p{color:#dddddd;margin:0;font-variant-numeric:tabular-nums}.install{padding:70px 0;background:var(--light)}.install-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px}.download{background:white;border:1px solid #dedede;border-radius:16px;padding:29px}.dl-row{display:flex;gap:16px;align-items:center;margin-bottom:20px}.dl-row img{width:66px;height:66px;border-radius:13px}.dl-row h3{margin:0 0 4px}.dl-row p{margin:0;font-size:14px;color:var(--muted)}.download button:disabled{cursor:not-allowed;background:#575757;color:#fff}.hint{font-size:14px;color:var(--muted);margin-top:14px}.steps{margin:0;padding-left:24px;color:var(--muted)}.steps li{padding:7px 0}.footer{padding:24px 0;color:#646464;font-size:14px}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.legal{font-size:14px;color:var(--muted);padding:14px 18px;background:#fff;border-left:4px solid var(--red);margin-top:30px}.small-link{color:var(--deep);font-weight:700}.jump{scroll-margin-top:90px}
+@media(max-width:850px){.shell{padding:0 22px}.links{gap:16px}.links a:not(.button){display:none}.hero{padding:52px 0}.hero-grid,.intro-grid,.install-grid{grid-template-columns:1fr;gap:25px}.hero-mark{padding:10px}.hero-mark img{max-width:250px}.feature{grid-template-columns:145px 1fr}.phones{grid-template-columns:repeat(2,1fr)}.phone img{height:355px}.screen-head{display:block}.tech-grid{grid-template-columns:repeat(2,1fr)}.people{grid-template-columns:1fr}.team,.tech,.intro,.screens,.install{padding:47px 0}.person{display:grid;grid-template-columns:47px 1fr;column-gap:16px;align-items:center}.person .avatar{grid-row:1/3;margin:0}.person h3{margin:0}.person p{grid-column:2}.hero h1{font-size:70px}}
+@media(max-width:440px){.shell{padding:0 17px}.nav{height:66px}.brand{font-size:18px}.links .button{padding:10px 12px}.hero h1{font-size:56px}.hero-mark img{max-width:230px}.phones{gap:12px}.phone img{height:270px;padding:4px;border-radius:12px}.feature{display:block}.feature strong{display:block;margin-bottom:4px}.tech-grid{grid-template-columns:1fr}.tech-item:nth-child(-n+3){border-color:#dedede}.tech-item:first-child{border-color:var(--red)}.download{padding:22px}}
+</style>
 </head>
 <body>
-<div class="app-shell">
-<aside class="rail">
-  <div class="brand"><img src="./icon-192.png" alt=""><span>RescueLink<span class="brand-period">.</span></span></div>
-  <nav class="rail-nav" aria-label="Navigation"></nav>
-  <div class="rail-foot"><span class="status-dot" id="rail-online"></span><span id="rail-status">Online</span><button class="quiet install" data-action="install"><span data-icon="download"></span> Install app</button></div>
-</aside>
-<main class="main">
-<header class="topbar">
-  <button class="wordmark" data-go="home" aria-label="Go home"><img src="./icon-192.png" alt=""><span>RescueLink<span class="brand-period">.</span></span></button>
-  <div class="desktop-title"><span class="eyebrow" id="page-context">Personal safety</span><span class="top-title" id="page-title">Home</span></div>
-  <div class="top-actions">
-    <button class="icon-btn" data-action="install" aria-label="Install app" title="Install app"><span data-icon="download"></span></button>
-    <button class="icon-btn" id="theme-toggle" data-action="theme" aria-label="Change theme"><span data-icon="sun"></span></button>
-    <button class="avatar" id="avatar" data-go="profile" aria-label="Open profile"><span data-icon="user"></span></button>
-  </div>
-</header>
-<section class="page" id="home">
-  <div class="home-copy"><h1>Always protected<span class="brand-period">.</span></h1><p class="muted">Your safety, wherever life takes you.</p></div>
-  <div class="status-chips" aria-label="Device status"><span class="status-chip"><i id="online-dot" class="status-dot"></i><span id="online-status">Online</span></span><span class="status-chip"><i id="gps-dot" class="status-dot neutral"></i><span id="gps-status">GPS off</span></span><span class="status-chip"><span data-icon="battery"></span><span id="battery-status">Battery —</span></span></div>
-  <div class="home-grid">
-    <div class="hero panel">
-      <div class="hero-top"><span class="pill red-pill"><span data-icon="shield"></span> Emergency assistance</span><span id="sos-state" class="tiny muted">Ready</span></div>
-      <div class="sos-wrap"><div class="sos-rings"><button class="sos" id="sos-button" data-action="sos"><span data-icon="shield-alert"></span><strong>SOS</strong><span>TAP FOR HELP</span></button></div></div>
-      <p id="sos-instruction" class="muted center">Prepare an emergency message and call trusted contacts.</p>
-      <a class="button outline full" href="tel:112"><span data-icon="phone"></span> Call 112 <span class="tiny">India</span></a>
-      <button class="button outline full" id="end-sos" hidden data-action="end-sos">End emergency</button>
-    </div>
-    <div class="home-side">
-      <article class="panel gps-card">
-        <div class="item-title"><span class="square-icon"><span data-icon="locate"></span></span><div><h2>Live location</h2><p class="muted" id="gps-details">Enable GPS to see your position.</p></div><span class="pill" id="gps-pill">Off</span></div>
-        <div class="gps-data" id="gps-coords" hidden></div>
-        <div class="button-row"><button class="button primary" id="gps-button" data-action="gps">Enable GPS</button><button class="button outline" data-action="gps-map">View map</button></div>
-      </article>
-      <button class="health-card home-health" data-go="medical" id="home-card" aria-label="Open medical ID"></button>
-      <button class="panel quick-contact" data-go="contacts"><span class="square-icon"><span data-icon="users"></span></span><div><h2>Emergency contacts</h2><p class="muted" id="contact-count">Set up trusted contacts</p></div><span data-icon="chevron"></span></button>
-    </div>
-  </div>
-  <div class="notice" id="vault-notice"><span data-icon="lock"></span><div><strong>Your information stays on this device.</strong><p>Set up a private vault to save your profile and emergency contacts.</p></div><button class="text-btn" data-action="vault">Set up</button></div>
-</section>
-
-<section class="page map-page" id="explore" hidden>
-  <div class="map-shell" id="map-shell">
-    <div class="map-canvas" id="map-viewport" role="application" aria-label="Interactive world map">
-      <canvas id="world-map" aria-hidden="true"></canvas><div id="tile-layer" aria-hidden="true"></div><canvas id="map-overlay" aria-hidden="true"></canvas>
-    </div>
-    <div class="map-top">
-      <form id="search-form" class="map-search"><span data-icon="search"></span><input id="map-query" type="search" placeholder="Search any place" autocomplete="off" aria-label="Search places"><button type="submit" class="search-button">Search</button></form>
-      <div class="map-chips" id="map-categories"><button data-category="hospital"><span data-icon="cross"></span> Hospitals</button><button data-category="pharmacy">Pharmacies</button><button data-category="police">Police</button><button data-category="petrol station">Fuel</button><button data-category="cafe">Cafés</button></div>
-      <div id="map-results" class="map-results" hidden></div>
-    </div>
-    <div class="map-tools"><button data-map="zoom-in" title="Zoom in" aria-label="Zoom in"><span data-icon="plus"></span></button><button data-map="zoom-out" title="Zoom out" aria-label="Zoom out"><span data-icon="minus"></span></button><button data-map="gps" title="My location" aria-label="My location"><span data-icon="locate"></span></button><button data-map="world" title="World view" aria-label="World view"><span data-icon="globe"></span></button></div>
-    <div class="map-bottom">
-      <div class="map-destination" id="map-destination" hidden><div class="item-title"><div><strong id="map-place">Selected place</strong><p class="muted tiny" id="map-place-detail"></p></div><button data-map="clear-pin" class="icon-btn" aria-label="Close place"><span data-icon="x"></span></button></div><div class="button-row"><button class="button primary" data-map="directions"><span data-icon="route"></span> Directions</button><button class="button outline" data-map="set-start">Set start</button></div><p id="map-route-status" class="tiny muted"></p></div>
-      <div class="map-mode"><div><strong id="map-status">Offline world</strong><div class="tiny muted">Online streets · Offline world overview</div></div><button class="button outline compact" data-map="toggle" id="map-toggle">Go online</button></div>
-      <a class="map-attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> <span class="map-attribution">· Natural Earth · Photon</span>
-    </div>
-  </div>
-</section>
-
-<section class="page" id="safety" hidden>
-  <div class="page-heading"><h1>Safety</h1><p class="muted">Essential emergency tools.</p></div>
-  <div class="safety-grid">
-    <button class="feature panel" data-go="medical"><span class="square-icon red-accent"><span data-icon="cross"></span></span><div><h2>Medical ID</h2><p>Personal health card</p></div><span data-icon="chevron"></span></button>
-    <button class="feature panel" data-go="contacts"><span class="square-icon"><span data-icon="users"></span></span><div><h2>Emergency contacts</h2><p>Manage trusted people</p></div><span data-icon="chevron"></span></button>
-    <button class="feature panel" data-go="toolkit"><span class="square-icon"><span data-icon="toolkit"></span></span><div><h2>Survival toolkit</h2><p>Siren and supported torch</p></div><span data-icon="chevron"></span></button>
-    <a class="feature panel emergency-call" href="tel:112"><span class="square-icon red-accent"><span data-icon="phone"></span></span><div><h2>Call 112</h2><p>Emergency services · India</p></div><span data-icon="chevron"></span></a>
-  </div>
-  <div class="notice"><span data-icon="info"></span><div><strong>Direct help in emergencies</strong><p>RescueLink is not an emergency dispatch service. If there is immediate danger, call the local emergency number.</p></div></div>
-</section>
-
-<section class="page" id="activity" hidden>
-  <div class="page-heading"><h1>Activity</h1><p class="muted">Health, devices and safety history.</p></div>
-  <div class="activity-grid">
-    <article class="panel device-panel">
-      <div class="item-title"><span class="square-icon"><span data-icon="watch"></span></span><div><h2 id="device-name">Connect a device</h2><p id="device-status" class="muted">Not connected</p></div><span class="status-dot neutral" id="device-dot"></span></div>
-      <div class="button-row"><button class="button primary" id="ble-connect" data-action="ble-connect"><span data-icon="bluetooth"></span> Find Bluetooth devices</button><button class="button outline" id="ble-disconnect" data-action="ble-disconnect" hidden>Disconnect</button></div>
-      <p class="tiny muted" id="device-note">Compatible BLE heart rate and pulse oximeter sensors only.</p>
-    </article>
-    <div class="metrics">
-      <article class="panel metric"><div class="item-title"><span class="metric-icon red-accent"><span data-icon="heart"></span></span><h2>Heart rate</h2></div><div class="metric-value" id="heart-value">— <small>bpm</small></div><span class="tiny muted" id="heart-note">Waiting for sensor</span></article>
-      <article class="panel metric"><div class="item-title"><span class="metric-icon blue-accent"><span data-icon="drop"></span></span><h2>SpO₂</h2></div><div class="metric-value" id="oxygen-value">— <small>%</small></div><span class="tiny muted" id="oxygen-note">Waiting for sensor</span></article>
-      <article class="panel metric wide"><div class="item-title"><span class="metric-icon"><span data-icon="steps"></span></span><h2>Steps</h2></div><div class="metric-value">— <small>steps</small></div><span class="tiny muted">Web cannot read Android Health Connect. Use the native app for synced steps.</span></article>
-    </div>
-    <article class="panel history"><div class="section-head"><h2>Emergency history</h2><button class="text-btn" data-action="clear-history">Clear resolved</button></div><div id="history-list"></div></article>
-  </div>
-</section>
-
-<section class="page" id="help" hidden>
-  <div class="page-heading"><h1>Help AI</h1><p class="muted">Offline first-aid guide</p></div>
-  <div class="notice emergency-notice"><span data-icon="shield-alert"></span><div><strong>Immediate danger?</strong><p>For severe bleeding, chest pain, breathing difficulty or loss of consciousness, call emergency services now.</p></div><a class="button danger compact" href="tel:112">Call 112</a></div>
-  <div class="help-panel panel">
-    <div class="section-head"><h2>How can I help?</h2><span class="pill">Offline guide</span></div>
-    <p class="muted">Choose a topic or describe what happened. The guide matches keywords to first-aid information; it is not a diagnostic AI.</p>
-    <div class="help-chips" id="help-chips"></div>
-    <div class="chat" id="chat"><div class="chat-bubble">Tell me what happened, or select a first-aid topic.</div></div>
-    <form id="help-form" class="chat-form"><input id="help-input" placeholder="Describe the problem…" autocomplete="off" maxlength="400" aria-label="Describe the problem"><button class="button primary" type="submit" aria-label="Find guide"><span data-icon="send"></span></button></form>
-    <p class="tiny muted">No photos, symptoms or medical details are sent to a server. No diagnosis or prescriptions.</p>
-    <a class="text-link" href="https://www.nhs.uk/tests-and-treatments/first-aid/" target="_blank" rel="noopener">First-aid reference: NHS</a>
-  </div>
-</section>
-
-<section class="page" id="profile" hidden>
-  <div class="page-heading"><button class="back" data-go="home"><span data-icon="back"></span> Home</button><h1>Profile</h1><p class="muted">Your information, on your device.</p></div>
-  <div class="panel profile-summary"><div class="profile-photo" id="profile-photo"><span data-icon="user"></span></div><div><h2 id="profile-name">Your name</h2><p id="completion-text" class="completion">Profile incomplete</p><p class="tiny muted" id="completion-detail"></p></div></div>
-  <div class="vault-gate" id="profile-gate"></div>
-  <form class="panel form-grid protected" id="profile-form" hidden>
-    <label class="full-field">Profile photo<input type="file" id="photo-input" accept="image/*"><span class="tiny muted">Optional until you complete your profile. Only stored in your vault.</span></label>
-    <label>Full name<input name="name" maxlength="120" autocomplete="name" placeholder="Your name"></label><label>Date of birth<input name="dob" type="date" autocomplete="bday"></label>
-    <label>Phone<input name="phone" type="tel" maxlength="32" autocomplete="tel" placeholder="+91"></label><label>Email<input name="email" type="email" maxlength="180" autocomplete="email" placeholder="name@example.com"></label>
-    <label class="full-field">Address<textarea name="address" maxlength="300" autocomplete="street-address" rows="2"></textarea></label>
-    <label class="full-field">Disability / assistance needs<textarea name="disability" maxlength="500" rows="3" placeholder="Optional, e.g. mobility or hearing assistance"></textarea></label>
-    <button class="button primary full-field" type="submit">Save profile</button>
-    <button class="button outline full-field" type="button" data-action="remove-photo">Remove photo</button>
-  </form>
-  <div class="panel privacy-panel"><div class="section-head"><h2>Private storage</h2><span data-icon="lock"></span></div><p class="muted" id="vault-description">Create a local encrypted vault to save sensitive information.</p><div class="button-row"><button class="button outline" data-action="vault" id="vault-action">Set up vault</button><button class="button outline" data-action="lock-vault" id="lock-button" hidden>Lock vault</button></div><button class="text-btn danger-text" data-action="delete-vault" id="delete-vault" hidden>Erase local data</button></div>
-</section>
-
-<section class="page" id="contacts" hidden>
-  <div class="page-heading"><button class="back" data-go="safety"><span data-icon="back"></span> Safety</button><h1>Emergency contacts</h1><p class="muted">People you can contact quickly during an emergency.</p></div>
-  <div class="vault-gate" id="contact-gate"></div>
-  <form class="panel form-grid protected" id="contact-form" hidden><label>Name<input name="name" required maxlength="80" placeholder="Contact name"></label><label>Phone number<input name="phone" type="tel" required maxlength="24" placeholder="+91 98765 43210"></label><label class="full-field">Relationship<input name="relation" maxlength="40" placeholder="Optional"></label><button class="button primary full-field" type="submit">Add contact</button><button class="button outline full-field" type="button" data-action="contact-picker" id="contact-picker" hidden>Choose from phone contacts</button></form>
-  <div id="contact-list" class="stack"></div>
-</section>
-
-<section class="page" id="medical" hidden>
-  <div class="page-heading"><button class="back" data-go="safety"><span data-icon="back"></span> Safety</button><h1>Medical ID</h1><p class="muted">Your personal health card.</p></div>
-  <div id="medical-card" class="health-card"></div>
-  <button class="button outline full" id="flip-card" data-action="flip-card"><span data-icon="refresh"></span> Flip card</button>
-  <div class="vault-gate" id="medical-gate"></div>
-  <form class="panel form-grid protected" id="medical-form" hidden><label>Blood group<select name="blood"><option value="">Not added</option><option>A+</option><option>A−</option><option>B+</option><option>B−</option><option>AB+</option><option>AB−</option><option>O+</option><option>O−</option></select></label><label>Allergies<input name="allergies" maxlength="300" placeholder="Known allergies"></label><label class="full-field">Medical conditions<textarea name="conditions" maxlength="500" rows="3" placeholder="Known conditions, e.g. diabetes"></textarea></label><label class="full-field">Current medicines<textarea name="medicines" maxlength="500" rows="2" placeholder="Optional"></textarea></label><label class="full-field">Medical notes<textarea name="notes" maxlength="500" rows="2"></textarea></label><button class="button primary full-field" type="submit">Save medical details</button></form>
-  <div class="protected" id="identity-panel" hidden><div class="section-head section-gap"><h2>Identity cards</h2><span class="pill"><span data-icon="lock"></span> Private</span></div><p class="muted tiny">Import only your own original documents. RescueLink does not issue or verify Aadhaar or ABHA cards.</p><div id="identity-cards" class="stack"></div></div>
-</section>
-
-<section class="page" id="toolkit" hidden>
-  <div class="page-heading"><button class="back" data-go="safety"><span data-icon="back"></span> Safety</button><h1>Survival toolkit</h1><p class="muted">Use tools only when safe.</p></div>
-  <article class="panel"><div class="item-title"><span class="square-icon red-accent"><span data-icon="siren"></span></span><div><h2>Audible alert</h2><p class="muted">Plays a loud alert on this device.</p></div></div><button class="button danger full" id="siren-button" data-action="siren">Start siren</button></article>
-  <article class="panel"><div class="item-title"><span class="square-icon"><span data-icon="flashlight"></span></span><div><h2>Flashlight</h2><p class="muted">Requires a supported camera and torch.</p></div></div><button class="button outline full" id="torch-button" data-action="torch">Turn on flashlight</button><p id="torch-status" class="tiny muted"></p></article>
-</section>
-<footer class="footer"><span>RescueLink · Personal safety companion</span><a href="https://112.gov.in/" target="_blank" rel="noopener">Emergency resources</a></footer>
+<header class="top"><nav class="shell nav" aria-label="Main navigation"><a class="brand" href="#home"><img src="assets/logo.webp" alt="">AidNet Project</a><div class="links"><a href="#about">About</a><a href="#technology">Technology</a><a href="#team">Team</a><a href="#install" class="button">Install app</a></div></nav></header>
+<main id="home">
+<section class="hero"><div class="shell hero-grid"><div><p class="eyebrow">B.Tech CSE project</p><h1>AidNet</h1><h2>Android app for personal safety and emergency assistance</h2><p>One app for emergency contacts, SOS communication, maps, medical information and basic first-aid guidance.</p><div class="hero-actions"><a class="button" href="#install">Get the Android app</a><a class="button secondary" href="#about">Explore the project</a></div></div><div class="hero-mark"><img src="assets/logo.webp" alt="AidNet red SOS Emergency application logo"></div></div></section>
+<section class="intro jump" id="about"><div class="shell intro-grid"><div><p class="section-label">About the project</p><h2>Help when it matters</h2><p class="lead">AidNet helps users prepare for emergencies and quickly access safety tools. It combines Android location services, trusted contacts and useful offline information into a simple interface.</p><p>Designed for students, families, travellers and people managing health conditions, AidNet aims to make important information easier to access in stressful situations.</p></div><div><div class="feature"><strong>SOS &amp; GPS</strong><span>Prepare a message with available location and open system calling.</span></div><div class="feature"><strong>Explore maps</strong><span>Compact Hyderabad map, India overview and optional downloads.</span></div><div class="feature"><strong>Medical ID</strong><span>Save personal health information and optional encrypted documents.</span></div><div class="feature"><strong>Activity</strong><span>Connect compatible Bluetooth LE wearables for available readings.</span></div><div class="feature"><strong>Help AI</strong><span>Offline educational first-aid guidance for common questions.</span></div></div></div></section>
+<section class="screens"><div class="shell"><div class="screen-head"><div><p class="section-label">Application interface</p><h2>See AidNet in action</h2></div><p>Development-stage screenshots from the Android project. The latest Lite design may differ.</p></div><div class="phones"><figure class="phone"><img src="assets/home.webp" alt="Early SOS home screen" loading="lazy"><figcaption>SOS home</figcaption></figure><figure class="phone"><img src="assets/map.webp" alt="Explore map with search controls" loading="lazy"><figcaption>Explore</figcaption></figure><figure class="phone"><img src="assets/medical.webp" alt="Medical ID form" loading="lazy"><figcaption>Medical ID</figcaption></figure><figure class="phone"><img src="assets/help.webp" alt="Early Help AI first-aid interface" loading="lazy"><figcaption>Help AI</figcaption></figure></div></div></section>
+<section class="tech jump" id="technology"><div class="shell"><p class="section-label">Development</p><h2>How we built it</h2><p class="lead">Native Android development with a focus on privacy, offline access and straightforward navigation.</p><div class="tech-grid"><div class="tech-item"><h3>Kotlin</h3><p>Primary programming language for application logic.</p></div><div class="tech-item"><h3>Jetpack Compose</h3><p>Native Android interface and screen design.</p></div><div class="tech-item"><h3>Android Studio &amp; Gradle</h3><p>Development, debugging and APK generation.</p></div><div class="tech-item"><h3>GPS &amp; Bluetooth LE</h3><p>Android location updates and compatible wearable connections.</p></div><div class="tech-item"><h3>OpenStreetMap &amp; Mapsforge</h3><p>Map data, vector rendering and offline exploration.</p></div><div class="tech-item"><h3>SQLite, Android Keystore &amp; Python</h3><p>Offline databases, protected documents and map data preparation.</p></div></div></div></section>
+<section class="team jump" id="team"><div class="shell"><p class="section-label">Project team</p><h2>Presented by</h2><p class="lead">Department of Computer Science and Engineering, B.Tech CSE.</p><div class="people"><article class="person"><div class="avatar" aria-hidden="true">RR</div><h3>Ruqayya Rehan</h3><p>Roll No. 161024733029</p></article><article class="person"><div class="avatar" aria-hidden="true">RA</div><h3>Rafia Asad</h3><p>Roll No. 161024733024</p></article><article class="person"><div class="avatar" aria-hidden="true">HB</div><h3>Habeeba Banu</h3><p>Roll No. 161024733018</p></article></div></div></section>
+<section class="install jump" id="install"><div class="shell"><p class="section-label">Installation</p><h2>Install AidNet on Android</h2><div class="install-grid"><div class="download"><div class="dl-row"><img src="assets/logo.webp" alt=""><div><h3>AidNet V4.0 Lite</h3><p>Android APK · latest build confirmed by team</p></div></div><a class="button" id="apk-download" href="https://github.com/syedaarishmehdii-ui/RescueLink/releases">View APK releases</a><p class="hint">Download the APK from the published GitHub release. If no release is listed, the installer is not yet uploaded.</p></div><div><h3>Installation guide</h3><ol class="steps"><li>Download the supplied APK to your Android phone.</li><li>Open it using the phone's normal file installer.</li><li>Follow Android's installation and security checks. Keep Play Protect enabled.</li><li>Open AidNet and complete the basic profile. Enable only the permissions needed for your features.</li></ol></div></div><p class="legal"><strong>Project prototype:</strong> AidNet assists with emergency preparedness and communication. It cannot guarantee emergency delivery, GPS accuracy, or medical diagnosis.</p></div></section>
 </main>
-<nav class="bottom-nav" aria-label="Bottom navigation"></nav>
-</div>
-<dialog id="dialog"><div id="dialog-inner"></div></dialog>
-<div id="toast" role="status" aria-live="polite" hidden></div>
+<footer class="footer"><div class="shell foot"><span>AidNet Project · Department of CSE</span><span>B.Tech CSE</span></div></footer>
 </body>
 </html>
